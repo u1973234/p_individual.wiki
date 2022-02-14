@@ -1,0 +1,1 @@
+He creat un compte GitHub d'usuari amb el correu de la universitat i nom d'usuari el número de UDG. S'han assignat les diferents tasques pendents a realitzar juntament amb aquesta mateixa documentació, per tal de aprendre a moure's per l'entorn.
